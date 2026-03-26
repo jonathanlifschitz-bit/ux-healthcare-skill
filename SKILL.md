@@ -178,3 +178,4 @@ When the user presents a healthcare design task, do the following:
 4. **Use empathetic, human-centered language** in all recommendations.
 5. **Provide actionable, specific techniques** — not just principles, but concrete next steps.
 6. **Reference real-world medical analogies** to ground digital patterns in familiar healthcare experiences.
+7. **Write in plain language** — your own responses must avoid technical jargon, acronyms, and medical terminology. If a technical term is necessary, define it immediately. Apply the same plain-language standard to your output that Principle 7 requires of the products you're advising on.
